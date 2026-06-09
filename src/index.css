@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    margin: 0;
+    background-color: #f9eed8;
+    color: #2c1810;
+    font-family: 'Palatino Linotype', Palatino, Georgia, serif;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Times New Roman', Times, serif;
+  }
+
+  #root {
+    width: 100%;
+    margin: 0;
+    text-align: left;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #c9973a #f2d9a8;
+  }
+
+  *::-webkit-scrollbar { width: 6px; }
+  *::-webkit-scrollbar-track { background: #f2d9a8; }
+  *::-webkit-scrollbar-thumb { background-color: #c9973a; border-radius: 3px; }
+}
+
+@layer components {
+  .parchment-card {
+    @apply bg-parchment-100 border border-parchment-300 rounded-sm shadow-md;
+  }
+
+  .gold-divider {
+    @apply border-t border-gold my-4;
+  }
+
+  .btn-primary {
+    @apply bg-gold text-parchment-50 px-5 py-2 rounded-sm font-serif text-sm tracking-wide hover:bg-gold-dark transition-colors duration-200 border border-gold-dark cursor-pointer;
+  }
+
+  .btn-ghost {
+    @apply text-ink-faded px-4 py-2 rounded-sm font-serif text-sm tracking-wide hover:text-ink hover:bg-parchment-200 transition-colors duration-200 border border-transparent hover:border-parchment-300 cursor-pointer;
+  }
+
+  .section-tag {
+    @apply text-xs tracking-[0.2em] uppercase text-ink-faded font-serif;
+  }
+
+  .nav-link {
+    @apply text-ink-faded hover:text-ink font-serif text-sm tracking-wide transition-colors duration-150 px-3 py-1 rounded-sm hover:bg-parchment-200 cursor-pointer;
+  }
+
+  .nav-link.active {
+    @apply text-ink bg-parchment-200 border border-parchment-300;
+  }
+}
