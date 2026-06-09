@@ -6,6 +6,7 @@ import ReligionDetail from './pages/ReligionDetail';
 import Compare from './pages/Compare';
 import Create from './pages/Create';
 
+
 export default function App() {
   return (
     <BrowserRouter>
